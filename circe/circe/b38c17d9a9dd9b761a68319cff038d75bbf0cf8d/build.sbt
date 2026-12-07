@@ -114,7 +114,7 @@ lazy val docs = project
     moduleName := "circe-docs",
     name := "Circe docs",
     libraryDependencies ++= Seq(
-      "io.circe" %% "circe-generic-extras" % "0.14.3",
+      "io.circe" %% "circe-generic-extras" % "0.14.4",
       "io.circe" %% "circe-optics" % opticsVersion
     ),
     tlSitePublishBranch := Some("series/0.14.x"),
